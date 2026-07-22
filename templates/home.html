@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LingoBridge</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+            <h2>🌎 LingoBridge</h2>
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Pricing</a>
+            <a href="#">Translator</a>
+            <a href="#">About</a>
+        </div>
+
+        <div class="actions">
+            <button class="google-btn">
+                Sign in with Google
+            </button>
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Learn Spanish Through English</h1>
+
+            <p>
+                Start your Spanish journey with interactive lessons,
+                pronunciation practice, quizzes, and AI-powered translation.
+                Learn step by step from beginner to advanced.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="start-btn">
+                    Start Learning
+                </button>
+
+                <button class="premium-btn">
+                    Explore Premium
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://placehold.co/500x400?text=LingoBridge"
+                alt="LingoBridge">
+
+        </div>
+
+    </section>
+    <!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-users"></i>
+        <h2>50K+</h2>
+        <p>Global Learners</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-book-open"></i>
+        <h2>300+</h2>
+        <p>Interactive Lessons</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-robot"></i>
+        <h2>AI</h2>
+        <p>Smart Tutor</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-star"></i>
+        <h2>4.9/5</h2>
+        <p>User Rating</p>
+    </div>
+
+</section>
+
+ <!-- ================= LANGUAGES ================= -->
+
+<section class="languages">
+
+    <h2>Choose Your Learning Journey</h2>
+
+    <p class="language-subtitle">
+        More languages will be added as LingoBridge grows.
+    </p>
+
+    <div class="language-grid">
+
+        <div class="language-card available">
+
+            <div class="flag">🇪🇸</div>
+
+            <h3>Spanish</h3>
+
+            <span class="status available-text">
+                Available Now
+            </span>
+
+        </div>
+
+        <div class="language-card">
+
+            <div class="flag">🇫🇷</div>
+
+            <h3>French</h3>
+
+            <span class="status">
+                Coming Soon
+            </span>
+
+        </div>
+
+        <div class="language-card">
+
+            <div class="flag">🇯🇵</div>
+
+            <h3>Japanese</h3>
+
+            <span class="status">
+                Coming Soon
+            </span>
+
+        </div>
+
+        <div class="language-card">
+
+            <div class="flag">🇰🇷</div>
+
+            <h3>Korean</h3>
+
+            <span class="status">
+                Coming Soon
+            </span>
+
+        </div>
+
+    </div>
+
+</section>  
+<!-- ================= FREE COURSES ================= -->
+
+    <section class="courses">
+
+        <h2>Free Beginner Courses</h2>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <h3><i class="fa-solid fa-hand-wave"></i> Greetings</h3>
+                <p>Learn how to say hello, goodbye, and introduce yourself.</p>
+                <button>Start Learning</button>
+            </div>
+
+            <div class="course-card">
+                <h3><i class="fa-solid fa-hashtag"></i> Numbers</h3>
+                <p>Master Spanish numbers from 0 to 100.</p>
+                <button>Start Learning</button>
+            </div>
+
+            <div class="course-card">
+                <h3><i class="fa-solid fa-palette"></i> Colors</h3>
+                <p>Learn common colors with pronunciation and examples.</p>
+                <button>Start Learning</button>
+            </div>
+
+            <div class="course-card">
+                <h3>👨‍👩‍👧 Family</h3>
+                <p>Discover Spanish words for family members.</p>
+                <button>Start Learning</button>
+            </div>
+
+            <div class="course-card">
+                <h3><i class="fa-solid fa-utensils"></i> Food</h3>
+                <p>Learn everyday food vocabulary in Spanish.</p>
+                <button>Start Learning</button>
+            </div>
+
+            <div class="course-card">
+                <h3>🐶 Animals</h3>
+                <p>Explore common animal names with pronunciation.</p>
+                <button>Start Learning</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PREMIUM ================= -->
+
+    <section class="premium">
+
+        <h2>🔒 Premium Learning</h2>
+
+        <p class="premium-subtitle">
+            Unlock advanced lessons, AI tutoring,
+            AI video classes, pronunciation practice,
+            certificates, quizzes and more.
+        </p>
+
+        <div class="premium-grid">
+
+            <div class="premium-card">
+
+                <span class="badge">Premium Course</span>
+
+                <h3>Business Spanish</h3>
+
+                <p>
+                    Professional conversations,
+                    business vocabulary,
+                    AI Tutor,
+                    AI Videos,
+                    Certificate.
+                </p>
+
+                <div class="price">$1.99</div>
+
+                <button>
+                    Unlock Course
+                </button>
+
+            </div>
+
+            <div class="premium-card">
+
+                <span class="badge">Premium Quiz</span>
+
+                <h3>50 Question Challenge</h3>
+
+                <p>
+                    50 AI-generated questions,
+                    score report,
+                    review mistakes,
+                    progress tracking.
+                </p>
+
+                <div class="price">$0.49</div>
+
+                <button>
+                    Unlock Quiz
+                </button>
+
+            </div>
+
+            <div class="premium-card">
+
+                <span class="badge">Bundle</span>
+
+                <h3>5 Premium Courses</h3>
+
+                <p>
+                    Save more with our complete
+                    Premium Learning Bundle.
+                </p>
+
+                <div class="price">$8.99</div>
+
+                <button>
+                    Buy Bundle
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <h2>What Our Learners Say</h2>
+
+    <p class="testimonial-subtitle">
+        Thousands of learners trust LingoBridge to improve their language skills.
+    </p>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="review">
+                "LingoBridge helped me learn basic Spanish in just a few weeks.
+                The AI Tutor is amazing!"
+            </p>
+
+            <h3>Emma Johnson</h3>
+
+            <span>🇺🇸 United States</span>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="review">
+                "The lessons are clear and interactive.
+                I finally enjoy learning a new language."
+            </p>
+
+            <h3>Daniel Brown</h3>
+
+            <span>🇬🇧 United Kingdom</span>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="review">
+                "AI pronunciation practice makes a huge difference.
+                Highly recommended!"
+            </p>
+
+            <h3>Sophia Miller</h3>
+
+            <span>🇨🇦 Canada</span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <p class="faq-subtitle">
+        Everything you need to know before you start learning.
+    </p>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do I need any previous Spanish experience?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    No. Our beginner courses are designed for learners with zero experience.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Is Google Sign-In free?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. Creating an account with Google is completely free.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What do Premium courses include?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Premium courses include AI Tutor, AI-generated quizzes, pronunciation practice,
+                    AI video lessons, certificates, and more.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I learn on my phone?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. LingoBridge is designed to work on desktop, tablet, and mobile devices.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <h2>🌍 LingoBridge</h2>
+
+                <p>
+                    Learn languages with AI-powered lessons,
+                    interactive exercises,
+                    pronunciation practice,
+                    and personalized learning.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Learning</h3>
+
+                <a href="#">Free Courses</a>
+                <a href="#">Premium Courses</a>
+                <a href="#">AI Tutor</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Company</h3>
+
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Careers</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Support</h3>
+
+                <a href="#">Help Center</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 LingoBridge. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+
+</body>
+
+</html>
