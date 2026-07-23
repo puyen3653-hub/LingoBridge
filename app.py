@@ -3,7 +3,12 @@ from flask_sqlalchemy import SQLAlchemy
 
 app = Flask(__name__)
 
-db = SQLAlchemy()
+# ================= Database =================
+
+app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///database/lingo.db"
+app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+
+db = SQLAlchemy(app)
 
 @app.route("/")
 def home():
