@@ -1,84 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>LingoBridge</title>
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-
-<body>
-
-    <!-- ================= NAVBAR ================= -->
-
-    <nav>
-
-        <div class="logo">
-            <h2>🌎 LingoBridge</h2>
-        </div>
-
-        <div class="menu">
-            <a href="#">Home</a>
-            <a href="#">Courses</a>
-            <a href="#">Pricing</a>
-            <a href="#">Translator</a>
-            <a href="#">About</a>
-        </div>
-
-        <div class="actions">
-            <button class="google-btn">
-                Sign in with Google
-            </button>
-        </div>
-
-    </nav>
+{% block content %}
 
     <!-- ================= HERO ================= -->
 
-    <section class="hero">
+<section class="hero">
 
-        <div class="hero-text">
+    <div class="hero-text">
 
-            <h1>Learn Spanish Through English</h1>
+        <h1>Master Languages with AI</h1>
 
-            <p>
-                Start your Spanish journey with interactive lessons,
-                pronunciation practice, quizzes, and AI-powered translation.
-                Learn step by step from beginner to advanced.
-            </p>
+        <p>
+            Learn Spanish through English with AI-powered lessons,
+            interactive quizzes, pronunciation practice,
+            personalized tutoring, and smart progress tracking.
+            Start your language journey from beginner to advanced.
+        </p>
 
-            <div class="hero-buttons">
+        <div class="hero-buttons">
 
-                <button class="start-btn">
-                    Start Learning
-                </button>
+            <a href="/courses" class="start-btn">
+                Start Learning
+            </a>
 
-                <button class="premium-btn">
-                    Explore Premium
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-
-            <img src="https://placehold.co/500x400?text=LingoBridge"
-                alt="LingoBridge">
+            <a href="/pricing" class="premium-btn">
+                Explore Premium
+            </a>
 
         </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://placehold.co/500x400?text=LingoBridge"
+             alt="AI Language Learning Illustration">
+
+    </div>
+
+</section>
 
     </section>
     <!-- ================= STATS ================= -->
@@ -431,71 +391,4 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     </div>
 
 </section>
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="footer">
-
-        <div class="footer-container">
-
-            <div class="footer-brand">
-
-                <h2>🌍 LingoBridge</h2>
-
-                <p>
-                    Learn languages with AI-powered lessons,
-                    interactive exercises,
-                    pronunciation practice,
-                    and personalized learning.
-                </p>
-
-            </div>
-
-            <div class="footer-links">
-
-                <h3>Learning</h3>
-
-                <a href="#">Free Courses</a>
-                <a href="#">Premium Courses</a>
-                <a href="#">AI Tutor</a>
-
-            </div>
-
-            <div class="footer-links">
-
-                <h3>Company</h3>
-
-                <a href="#">About Us</a>
-                <a href="#">Contact</a>
-                <a href="#">Careers</a>
-
-            </div>
-
-            <div class="footer-links">
-
-                <h3>Support</h3>
-
-                <a href="#">Help Center</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-
-            <p>
-                © 2026 LingoBridge. All Rights Reserved.
-            </p>
-
-        </div>
-
-    </footer>
-
-<script src="{{ url_for('static', filename='js/main.js') }}"></script>
-
-
-</body>
-
-</html>
+{% endblock %}
